@@ -5,54 +5,88 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yusuf Ojo Raifu — Founder, Data Analysis &amp; UI/UX, AI Safety</title>
   <meta name="description" content="Yusuf Ojo Raifu is the founder of Boompei, working in data analysis and UI/UX design, and moving into AI security and AI safety. Based in Derby, UK.">
-  <meta name="theme-color" content="#0b0d12">
+  <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1016" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Yusuf Ojo Raifu">
   <meta property="og:description" content="Founder at Boompei. Data analysis and UI/UX design. AI safety and safeguards against AI-enabled scams.">
   <meta property="og:type" content="website">
+  <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" role="banner">
+  <header class="nav" id="nav">
     <div class="wrap nav__in">
-      <a class="brand" href="#top" aria-label="Yusuf Ojo Raifu, home">YOR</a>
-      <nav aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Yusuf Ojo Raifu, back to top">
+        <span class="brand__mark" aria-hidden="true">YR</span>
+        <span class="brand__name">Yusuf Ojo Raifu</span>
+      </a>
+      <nav class="nav__links" id="menu" aria-label="Primary">
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#education">Education</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact" class="nav__cta">Contact</a></li>
         </ul>
       </nav>
-      <button class="theme" id="theme" type="button" aria-label="Switch colour theme">
-        <span aria-hidden="true">◐</span>
-      </button>
+      <div class="nav__tools">
+        <button class="icon-btn" id="theme" type="button" aria-label="Switch colour theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.4 5.4 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.8.9-3.4 2.26-4.4A9.2 9.2 0 0 0 12 3Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="bars" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero wrap" id="top">
+    <!-- HERO -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-h">
       <div class="hero__text">
-        <p class="eyebrow">Derby, England, United Kingdom</p>
-        <h1>Yusuf Ojo Raifu</h1>
-        <p class="lede">Founder at Boompei. Data analysis and UI/UX design. Studying leadership and management at the University of Derby, and moving into <strong>AI safety</strong>.</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Derby, England, United Kingdom</p>
+        <h1 id="hero-h">Yusuf Ojo <em>Raifu</em></h1>
+        <p class="role">Founder at Boompei <span aria-hidden="true">·</span> Data Analysis &amp; UI/UX Design <span aria-hidden="true">·</span> AI Safety</p>
+        <p class="lede">I run a live consumer platform in Nigeria, study leadership and management at the University of Derby, and build practical safeguards against AI-enabled scams and fraud.</p>
         <ul class="cta">
-          <li><a class="btn btn--primary" href="#projects">View projects</a></li>
+          <li><a class="btn btn--primary" href="#projects">View projects <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0 6-6m-6 6-6-6"/></svg></a></li>
           <li><a class="btn" href="mailto:rauffyusuf8@gmail.com">Email me</a></li>
-          <li><a class="btn" href="https://www.linkedin.com/in/yusuf-ojo-raifu-085163204/" rel="noopener">LinkedIn</a></li>
-          <li><a class="btn" href="https://github.com/onepolymath" rel="noopener">GitHub</a></li>
+          <li><a class="btn btn--ghost" href="https://www.linkedin.com/in/yusuf-ojo-raifu-085163204/" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn btn--ghost" href="https://github.com/onepolymath" rel="noopener">GitHub</a></li>
         </ul>
       </div>
       <figure class="portrait">
-        <img src="assets/yusuf.jpg" width="400" height="400" alt="Portrait of Yusuf Ojo Raifu" fetchpriority="high">
+        <div class="portrait__frame">
+          <picture>
+            <source srcset="assets/portrait.webp" type="image/webp">
+            <img src="assets/portrait.jpg" width="800" height="852" alt="Portrait of Yusuf Ojo Raifu" fetchpriority="high">
+          </picture>
+        </div>
+        <figcaption class="portrait__tag">
+          <span class="portrait__k">Founder</span>
+          <span class="portrait__v">Boompei</span>
+        </figcaption>
       </figure>
     </section>
 
+    <!-- NOW -->
+    <section class="wrap now" aria-label="Currently">
+      <ul class="now__grid">
+        <li><span class="now__k">Building</span><span class="now__v">Boompei, a Nigerian platform for data, airtime, bills and exam pins</span></li>
+        <li><span class="now__k">Studying</span><span class="now__v">MRes Leadership and Management, University of Derby</span></li>
+        <li><span class="now__k">Researching</span><span class="now__v">Safeguards against AI-enabled scams and fraud</span></li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
     <section class="wrap section" id="about" aria-labelledby="about-h">
-      <h2 id="about-h"><span class="num">01</span> About</h2>
+      <header class="sec-head"><p class="kicker">01 — About</p><h2 id="about-h">A founder moving into <em>AI safety</em></h2></header>
       <div class="about">
         <div class="prose">
           <p>I'm a Computer Science graduate from the University of Abuja and the founder of <a href="https://boompei.com" rel="noopener">Boompei</a>, a Nigerian platform for mobile data, airtime, electricity bills, DStv/GOtv subscriptions and exam pins, with a reseller API for partners.</p>
@@ -64,20 +98,22 @@
           <dl>
             <div><dt>Based in</dt><dd>Derby, UK</dd></div>
             <div><dt>Focus</dt><dd>Safeguards against AI-enabled scams and fraud</dd></div>
-            <div><dt>Languages</dt><dd>English (fluent), Yoruba (native)</dd></div>
+            <div><dt>Research interest</dt><dd>Ethical Leadership in the Age of AI</dd></div>
+            <div><dt>Languages</dt><dd>English (fluent) · Yoruba (native)</dd></div>
           </dl>
         </aside>
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
     <section class="wrap section" id="experience" aria-labelledby="exp-h">
-      <h2 id="exp-h"><span class="num">02</span> Experience</h2>
+      <header class="sec-head"><p class="kicker">02 — Experience</p><h2 id="exp-h">Where I've <em>worked</em></h2></header>
       <ol class="timeline">
-        <li>
-          <div class="when">Jun 2024 – Present</div>
-          <div class="what">
+        <li class="tl tl--now">
+          <p class="tl__when">Jun 2024 — Present</p>
+          <div class="tl__body">
             <h3>Founder &amp; General Manager</h3>
-            <p class="org"><a href="https://boompei.com" rel="noopener">Boompei</a> · Abuja, Nigeria · Remote</p>
+            <p class="tl__org"><a href="https://boompei.com" rel="noopener">Boompei</a><span>Abuja, Nigeria · Remote</span></p>
             <ul>
               <li>Lead a live consumer platform that sells mobile data, airtime, electricity bills, DStv/GOtv subscriptions and exam pins.</li>
               <li>Took the product from scope and requirements through to launch, and delivered a reseller API so partners can sell services through the platform.</li>
@@ -85,33 +121,33 @@
             </ul>
           </div>
         </li>
-        <li>
-          <div class="when">Ongoing</div>
-          <div class="what">
+        <li class="tl tl--now">
+          <p class="tl__when">Ongoing</p>
+          <div class="tl__body">
             <h3>Builder &amp; Operator</h3>
-            <p class="org">Elegant Hub</p>
+            <p class="tl__org">Elegant Hub</p>
             <ul>
               <li>Help build and run an online fashion store for bags, shoes and accessories, from product listings to customer communication and orders.</li>
               <li>Plan, create and schedule social media content for the store.</li>
             </ul>
           </div>
         </li>
-        <li>
-          <div class="when">Sep 2023 – May 2024</div>
-          <div class="what">
+        <li class="tl">
+          <p class="tl__when">Sep 2023 — May 2024</p>
+          <div class="tl__body">
             <h3>Leadership Coach</h3>
-            <p class="org">Intellectual Learning Centre · Abuja, Nigeria</p>
+            <p class="tl__org">Intellectual Learning Centre<span>Abuja, Nigeria</span></p>
             <ul>
               <li>Coached software engineers, data scientists and IT professionals on leadership, teamwork and communication.</li>
               <li>Supported clearer working between technical and non-technical colleagues, and mentored people on career development and ethical decision-making in technology work.</li>
             </ul>
           </div>
         </li>
-        <li>
-          <div class="when">Jan 2022 – Aug 2023</div>
-          <div class="what">
+        <li class="tl">
+          <p class="tl__when">Jan 2022 — Aug 2023</p>
+          <div class="tl__body">
             <h3>IT Industrial Trainee</h3>
-            <p class="org">Femtech IT Ltd · Oyo State, Nigeria</p>
+            <p class="tl__org">Femtech IT Ltd<span>Oyo State, Nigeria</span></p>
             <ul>
               <li>Supported day-to-day IT operations, including troubleshooting, system setup, software installation and user support.</li>
               <li>Kept records of IT processes and issues.</li>
@@ -121,60 +157,69 @@
       </ol>
     </section>
 
+    <!-- PROJECTS -->
     <section class="wrap section" id="projects" aria-labelledby="proj-h">
-      <h2 id="proj-h"><span class="num">03</span> Projects</h2>
-      <p class="sub">Practical projects on safeguards for AI agents and against scams and fraud.</p>
+      <header class="sec-head"><p class="kicker">03 — Projects</p><h2 id="proj-h">Safeguards for <em>agents</em> and people</h2>
+        <p class="sec-sub">Practical projects on safeguards for AI agents and against scams and fraud.</p></header>
       <ul class="cards">
-        <li class="card">
+        <li class="card card--lead">
+          <p class="card__n">01</p>
           <h3>NLIP-Warrant</h3>
-          <p>Signed, narrowable, revocable delegation for AI agents, with a tamper-evident audit log.</p>
-          <a href="https://github.com/onepolymath/nlip-warrant" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a>
+          <p class="card__d">Signed, narrowable, revocable delegation for AI agents, with a tamper-evident audit log.</p>
+          <ul class="tags"><li>AI agents</li><li>Delegation</li><li>Audit log</li></ul>
+          <a class="card__link" href="https://github.com/onepolymath/nlip-warrant" rel="noopener">View on GitHub <span aria-hidden="true">↗</span><span class="sr"> (NLIP-Warrant)</span></a>
         </li>
         <li class="card">
+          <p class="card__n">02</p>
           <h3>VerifiedCounterparty</h3>
-          <p>A payment guard for AI agents.</p>
-          <a href="https://verified-counterparty.vercel.app" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a>
+          <p class="card__d">A payment guard for AI agents.</p>
+          <ul class="tags"><li>AI agents</li><li>Payments</li></ul>
+          <a class="card__link" href="https://verified-counterparty.vercel.app" rel="noopener">Open live demo <span aria-hidden="true">↗</span><span class="sr"> (VerifiedCounterparty)</span></a>
         </li>
         <li class="card">
+          <p class="card__n">03</p>
           <h3>Vouch</h3>
-          <p>Escrowed deals between Agent ID holders on BNB Chain.</p>
-          <a href="https://vouch-escrow-azure.vercel.app" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a>
+          <p class="card__d">Escrowed deals between Agent ID holders on BNB Chain.</p>
+          <ul class="tags"><li>BNB Chain</li><li>Escrow</li></ul>
+          <a class="card__link" href="https://vouch-escrow-azure.vercel.app" rel="noopener">Open live demo <span aria-hidden="true">↗</span><span class="sr"> (Vouch)</span></a>
         </li>
         <li class="card">
+          <p class="card__n">04</p>
           <h3>TrustPay</h3>
-          <p>Buyer-protected escrow with disputes and on-chain vendor reputation for Instagram and WhatsApp sellers, on Solana.</p>
+          <p class="card__d">Buyer-protected escrow with disputes and on-chain vendor reputation for Instagram and WhatsApp sellers, on Solana.</p>
+          <ul class="tags"><li>Solana</li><li>Escrow</li><li>Disputes</li></ul>
         </li>
         <li class="card">
+          <p class="card__n">05</p>
           <h3>ScamShield SOL</h3>
-          <p>Checks Solana tokens, links and transactions for scam signals before signing.</p>
+          <p class="card__d">Checks Solana tokens, links and transactions for scam signals before signing.</p>
+          <ul class="tags"><li>Solana</li><li>Scam detection</li></ul>
         </li>
       </ul>
     </section>
 
+    <!-- EDUCATION -->
     <section class="wrap section" id="education" aria-labelledby="edu-h">
-      <h2 id="edu-h"><span class="num">04</span> Education</h2>
+      <header class="sec-head"><p class="kicker">04 — Education</p><h2 id="edu-h">Academic <em>background</em></h2></header>
       <ul class="edu">
-        <li>
-          <div class="when">Apr 2026 – Jun 2027</div>
-          <div>
-            <h3>Master of Research (MRes), Leadership and Management</h3>
-            <p class="org">University of Derby</p>
-            <p>Business Management pathway. Preferred research topic: Ethical Leadership in the Age of AI.</p>
-          </div>
+        <li class="edu__card">
+          <p class="edu__when">Apr 2026 — Jun 2027</p>
+          <h3>Master of Research (MRes), Leadership and Management</h3>
+          <p class="edu__org">University of Derby</p>
+          <p>Business Management pathway. Preferred research topic: Ethical Leadership in the Age of AI.</p>
         </li>
-        <li>
-          <div class="when">2019 – 2023</div>
-          <div>
-            <h3>Bachelor of Science, Computer Science</h3>
-            <p class="org">University of Abuja</p>
-            <p>CGPA 3.2/5.0</p>
-          </div>
+        <li class="edu__card">
+          <p class="edu__when">2019 — 2023</p>
+          <h3>Bachelor of Science, Computer Science</h3>
+          <p class="edu__org">University of Abuja</p>
+          <p>CGPA 3.2/5.0</p>
         </li>
       </ul>
     </section>
 
+    <!-- SKILLS -->
     <section class="wrap section" id="skills" aria-labelledby="skills-h">
-      <h2 id="skills-h"><span class="num">05</span> Skills &amp; certifications</h2>
+      <header class="sec-head"><p class="kicker">05 — Skills</p><h2 id="skills-h">Skills &amp; <em>certifications</em></h2></header>
       <div class="two">
         <div>
           <h3 class="small">Skills</h3>
@@ -184,9 +229,9 @@
         </div>
         <div>
           <h3 class="small">Licences &amp; certifications</h3>
-          <ul class="plain">
+          <ul class="certs">
             <li>Google IT Support Professional Certificate</li>
-            <li>Google Project Management Professional Certificate (in progress)</li>
+            <li>Google Project Management Professional Certificate <span class="muted">(in progress)</span></li>
             <li>Learning Tree Leadership Development</li>
             <li>Customer Support Training</li>
             <li>Aspiring Leaders Boot Camp</li>
@@ -199,20 +244,24 @@
       </div>
     </section>
 
-    <section class="wrap section contact" id="contact" aria-labelledby="contact-h">
-      <h2 id="contact-h"><span class="num">06</span> Contact</h2>
-      <p class="big">Interested in AI safety, scam prevention, or building something together? Get in touch.</p>
-      <ul class="cta">
-        <li><a class="btn btn--primary" href="mailto:rauffyusuf8@gmail.com">rauffyusuf8@gmail.com</a></li>
-        <li><a class="btn" href="https://www.linkedin.com/in/yusuf-ojo-raifu-085163204/" rel="noopener">LinkedIn</a></li>
-        <li><a class="btn" href="https://github.com/onepolymath" rel="noopener">GitHub</a></li>
-        <li><a class="btn" href="https://boompei.com" rel="noopener">Boompei</a></li>
-      </ul>
+    <!-- CONTACT -->
+    <section class="wrap section section--last" id="contact" aria-labelledby="contact-h">
+      <div class="contact">
+        <p class="kicker kicker--light">06 — Contact</p>
+        <h2 id="contact-h">Let's talk about <em>AI safety</em>, scam prevention, or building something together.</h2>
+        <a class="contact__mail" href="mailto:rauffyusuf8@gmail.com">rauffyusuf8@gmail.com <span aria-hidden="true">→</span></a>
+        <ul class="contact__links">
+          <li><a href="https://www.linkedin.com/in/yusuf-ojo-raifu-085163204/" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/onepolymath" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://boompei.com" rel="noopener">Boompei <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
   <footer class="wrap foot">
     <p>© <span id="year">2026</span> Yusuf Ojo Raifu · Derby, UK</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
   <script src="script.js" defer></script>
 </body>
